@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Работа в Figma — Онбординг X5</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="getting-started.css">
+  <link rel="stylesheet" href="guides.css">
+</head>
+<body>
+  <aside class="sidebar" aria-label="Меню разделов">
+    <div class="sidebar-header">
+      <a class="brand" href="index.html" aria-label="Онбординг X5 — начало работы">
+        <span class="brand-mark"><img src="assets/getting-started/logo.svg" alt=""></span>
+        <span class="brand-copy"><strong>Онбординг X5</strong><small>Для дизайнеров</small></span>
+      </a>
+    </div>
+
+    <nav class="sections" aria-label="Разделы онбординга">
+      <a href="index.html" aria-label="Начало работы"><img src="assets/products/nav-home.svg" alt=""><span>Начало работы</span></a>
+      <a href="products.html" aria-label="Продукты"><img src="assets/getting-started/products.svg" alt=""><span>Продукты</span></a>
+      <a href="tasks.html" aria-label="Типы задач"><img src="assets/getting-started/tasks.svg" alt=""><span>Типы задач</span></a>
+      <a href="workflow.html" aria-label="Процесс задачи"><img src="assets/getting-started/workflow.svg" alt=""><span>Процесс задачи</span></a>
+      <a href="brief.html" aria-label="Понимание задачи"><img src="assets/getting-started/brief.svg" alt=""><span>Понимание задачи</span></a>
+      <a href="figma.html" aria-current="page" aria-label="Работа в Figma"><img src="assets/guides/active-figma.svg" alt=""><span>Работа в Figma</span></a>
+      <a href="quality.html" aria-label="Проверка изображения"><img src="assets/getting-started/quality.svg" alt=""><span>Проверка изображения</span></a>
+      <a href="print.html" aria-label="Картопад и печать"><img src="assets/getting-started/print.svg" alt=""><span>Картопад и печать</span></a>
+      <a href="handoff.html" aria-label="Самопроверка и доп. гайды"><img src="assets/getting-started/handoff.svg" alt=""><span>Самопроверка и доп. гайды</span></a>
+    </nav>
+
+    <div class="sidebar-help">
+      <p>Нужна помощь?</p>
+      <a class="contact sidebar-contact" href="https://t.me/lera_koshh" aria-label="Лера Кошечкина — менеджер проекта в Telegram">
+        <img class="avatar" src="assets/getting-started/avatar.png" alt="" width="40" height="40">
+        <span class="contact-copy"><strong>Лера Кошечкина</strong><small>Менеджер проекта</small></span>
+      </a>
+    </div>
+  </aside>
+
+  <div class="page">
+    <a class="skip" href="#main">К содержанию</a>
+    <header class="topbar">
+      <div class="breadcrumbs">
+        <span class="breadcrumb-parent">Онбординг</span>
+        <span class="breadcrumb-divider" aria-hidden="true">/</span>
+        <strong>Работа в Figma</strong>
+      </div>
+      <div class="page-progress">
+        <span>6 из 9</span>
+        <span class="progress-track" style="--step: 6" aria-hidden="true"></span>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <div class="page-content guide-content guide-content--figma">
+        <header class="guide-intro"><h1>Работа в Figma</h1><p>Для каждого продукта есть рабочий внутренний файл и клиентская версия. Работа начинается во внутренней Figma. После проверки менеджером переноси готовый результат в клиентский файл</p></header>
+        <div class="guide-grid">
+          <figure class="guide-card figma-example">
+            <figcaption class="figma-window"><span></span><span></span><span></span>Апельсин | внутренний</figcaption>
+            <div><div class="figma-art"><img src="assets/guides/figma-example.jpg" width="407" height="260" alt="Пример организации рабочих макетов акции «День оранжевого цвета»"><a href="https://redcollar.atlassian.net/jira/software/projects/XRG/boards/220?selectedIssue=XRG-58" target="_blank" rel="noopener noreferrer" aria-label="Ссылка на задачу в примере"></a></div></div>
+          </figure>
+          <section class="guide-card figma-rules" aria-label="Правила работы в Figma">
+            <ul class="task-checklist guide-checklist" role="list">
+              <li><span>Проверь, что ты открыл файл нужного продукта и нужную версию. Не собирай рабочий макет в клиентском файле</span></li>
+              <li><span>Называй фреймы, секции и компоненты так, чтобы были понятны задача, формат и дата</span></li>
+              <li><span>Размещай макеты по актуальности: новые и рабочие версии должны легко отличаться от старых; устаревшие версии приглушай до 20% прозрачности</span></li>
+              <li><span>Обозначай статус макета, выбранный вариант и форматы. При нескольких исполнителях указывай, кто работает над материалом</span></li>
+              <li><span>Используй доступные компоненты и палитры, не отсоединяй компоненты без необходимости</span></li>
+            </ul>
+          </section>
+        </div>
+        <section class="guide-section">
+          <h2>Рабочие и клиентские файлы в Figma</h2>
+          <div class="guide-grid">
+            <article class="colored-card colored-card--blue">
+              <div><h3>Рабочие файлы</h3><p>Для внутренней работы с макетами и адаптациями</p></div>
+              <a class="guide-link" href="https://www.figma.com/design/IRR20EyVxZkhcij2GrZAG1/%D0%A1%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D0%B0%D1%8F?node-id=348-2325&amp;t=XuL0PyAn0RZpxWZ1-4" target="_blank" rel="noopener noreferrer">Рабочие файлы<img src="assets/products/outbound.svg" width="16" height="16" alt=""></a>
+            </article>
+            <article class="colored-card colored-card--pink">
+              <div><h3>Клиентские файлы</h3><p>Для согласования клиентских макетов</p></div>
+              <a class="guide-link" href="https://www.figma.com/design/IRR20EyVxZkhcij2GrZAG1/%D0%A1%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D0%B0%D1%8F?node-id=347-220&amp;t=XuL0PyAn0RZpxWZ1-4" target="_blank" rel="noopener noreferrer">Клиентские файлы<img src="assets/products/outbound.svg" width="16" height="16" alt=""></a>
+            </article>
+          </div>
+        </section>
+        <footer class="page-footer guide-footer">
+          <a class="next-page previous-page" href="brief.html"><img src="assets/getting-started/arrow.svg" width="16" height="16" alt="">Понимание задачи</a>
+          <a class="next-page" href="quality.html">Проверка изображения<img src="assets/getting-started/arrow.svg" width="16" height="16" alt=""></a>
+        </footer>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

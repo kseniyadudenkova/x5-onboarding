@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Процесс задачи — Онбординг X5</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="getting-started.css">
+  <link rel="stylesheet" href="guides.css">
+</head>
+<body>
+  <aside class="sidebar" aria-label="Меню разделов">
+    <div class="sidebar-header">
+      <a class="brand" href="index.html" aria-label="Онбординг X5 — начало работы">
+        <span class="brand-mark"><img src="assets/getting-started/logo.svg" alt=""></span>
+        <span class="brand-copy"><strong>Онбординг X5</strong><small>Для дизайнеров</small></span>
+      </a>
+    </div>
+
+    <nav class="sections" aria-label="Разделы онбординга">
+      <a href="index.html" aria-label="Начало работы"><img src="assets/products/nav-home.svg" alt=""><span>Начало работы</span></a>
+      <a href="products.html" aria-label="Продукты"><img src="assets/getting-started/products.svg" alt=""><span>Продукты</span></a>
+      <a href="tasks.html" aria-label="Типы задач"><img src="assets/getting-started/tasks.svg" alt=""><span>Типы задач</span></a>
+      <a href="workflow.html" aria-current="page" aria-label="Процесс задачи"><img src="assets/guides/active-workflow.svg" alt=""><span>Процесс задачи</span></a>
+      <a href="brief.html" aria-label="Понимание задачи"><img src="assets/getting-started/brief.svg" alt=""><span>Понимание задачи</span></a>
+      <a href="figma.html" aria-label="Работа в Figma"><img src="assets/getting-started/figma.svg" alt=""><span>Работа в Figma</span></a>
+      <a href="quality.html" aria-label="Проверка изображения"><img src="assets/getting-started/quality.svg" alt=""><span>Проверка изображения</span></a>
+      <a href="print.html" aria-label="Картопад и печать"><img src="assets/getting-started/print.svg" alt=""><span>Картопад и печать</span></a>
+      <a href="handoff.html" aria-label="Самопроверка и доп. гайды"><img src="assets/getting-started/handoff.svg" alt=""><span>Самопроверка и доп. гайды</span></a>
+    </nav>
+
+    <div class="sidebar-help">
+      <p>Нужна помощь?</p>
+      <a class="contact sidebar-contact" href="https://t.me/lera_koshh" aria-label="Лера Кошечкина — менеджер проекта в Telegram">
+        <img class="avatar" src="assets/getting-started/avatar.png" alt="" width="40" height="40">
+        <span class="contact-copy"><strong>Лера Кошечкина</strong><small>Менеджер проекта</small></span>
+      </a>
+    </div>
+  </aside>
+
+  <div class="page">
+    <a class="skip" href="#main">К содержанию</a>
+    <header class="topbar">
+      <div class="breadcrumbs">
+        <span class="breadcrumb-parent">Онбординг</span>
+        <span class="breadcrumb-divider" aria-hidden="true">/</span>
+        <strong>Процесс задачи</strong>
+      </div>
+      <div class="page-progress">
+        <span>4 из 9</span>
+        <span class="progress-track" style="--step: 4" aria-hidden="true"></span>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <div class="page-content guide-content guide-content--workflow">
+        <header class="guide-intro"><h1>Как проходит задача</h1></header>
+        <div class="guide-stack">
+        <aside class="guide-callout">
+          <span class="callout-icon"><img src="assets/guides/message.svg" width="32" height="32" alt=""></span>
+          <div class="callout-copy"><h2>Всё обсуждение — в треде Mattermost</h2><p>Вопросы, решения, ссылки и договорённости не должны теряться в личных сообщениях</p></div>
+        </aside>
+        <ol class="workflow-steps" role="list">
+          <li><span class="workflow-number" aria-hidden="true">1</span>
+            <div><h2>Jira</h2><p>Клиент создаёт задачу в нужном проекте Jira и отмечает менеджера</p></div>
+          </li>
+          <li><span class="workflow-number" aria-hidden="true">2</span>
+            <div><h2>Mattermost</h2><p>Менеджер назначает исполнителя и создаёт тред в Mattermost с названием задачи и ссылкой на Jira</p></div>
+          </li>
+          <li><span class="workflow-number" aria-hidden="true">3</span>
+            <div><h2>Понимание задачи</h2><p>Ты изучаешь описание, задаёшь вопросы в треде и подтверждаешь, что вводных достаточно для работы</p></div>
+          </li>
+          <li><span class="workflow-number" aria-hidden="true">4</span>
+            <div><h2>Подключение арт-директора</h2><p>Менеджер подключает арт-директора, если задача сложная или нужна дополнительная проверка</p></div>
+          </li>
+          <li><span class="workflow-number" aria-hidden="true">5</span>
+            <div><h2>Подготовка макета</h2><p>Ты готовишь результат во внутренней Figma и отмечаешь менеджера для проверки</p></div>
+          </li>
+          <li><span class="workflow-number" aria-hidden="true">6</span>
+            <div><h2>Согласование с клиентом</h2><p>После проверки и подтверждения менеджера переносишь макет в клиентскую Figma и отправляешь ему ссылку. Менеджер передаст её клиенту на согласование</p></div>
+          </li>
+        </ol>
+        </div>
+        <footer class="page-footer guide-footer">
+          <a class="next-page previous-page" href="tasks.html"><img src="assets/getting-started/arrow.svg" width="16" height="16" alt="">Типы задач</a>
+          <a class="next-page" href="brief.html">Понимание задачи<img src="assets/getting-started/arrow.svg" width="16" height="16" alt=""></a>
+        </footer>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

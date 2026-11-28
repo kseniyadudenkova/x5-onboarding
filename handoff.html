@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Самопроверка и доп. гайды — Онбординг X5</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="getting-started.css">
+  <link rel="stylesheet" href="guides.css">
+  <script src="checklist.js" defer></script>
+</head>
+<body>
+  <aside class="sidebar" aria-label="Меню разделов">
+    <div class="sidebar-header">
+      <a class="brand" href="index.html" aria-label="Онбординг X5 — начало работы">
+        <span class="brand-mark"><img src="assets/getting-started/logo.svg" alt=""></span>
+        <span class="brand-copy"><strong>Онбординг X5</strong><small>Для дизайнеров</small></span>
+      </a>
+    </div>
+
+    <nav class="sections" aria-label="Разделы онбординга">
+      <a href="index.html" aria-label="Начало работы"><img src="assets/products/nav-home.svg" alt=""><span>Начало работы</span></a>
+      <a href="products.html" aria-label="Продукты"><img src="assets/getting-started/products.svg" alt=""><span>Продукты</span></a>
+      <a href="tasks.html" aria-label="Типы задач"><img src="assets/getting-started/tasks.svg" alt=""><span>Типы задач</span></a>
+      <a href="workflow.html" aria-label="Процесс задачи"><img src="assets/getting-started/workflow.svg" alt=""><span>Процесс задачи</span></a>
+      <a href="brief.html" aria-label="Понимание задачи"><img src="assets/getting-started/brief.svg" alt=""><span>Понимание задачи</span></a>
+      <a href="figma.html" aria-label="Работа в Figma"><img src="assets/getting-started/figma.svg" alt=""><span>Работа в Figma</span></a>
+      <a href="quality.html" aria-label="Проверка изображения"><img src="assets/getting-started/quality.svg" alt=""><span>Проверка изображения</span></a>
+      <a href="print.html" aria-label="Картопад и печать"><img src="assets/getting-started/print.svg" alt=""><span>Картопад и печать</span></a>
+      <a href="handoff.html" aria-current="page" aria-label="Самопроверка и доп. гайды"><img src="assets/guides/active-handoff.svg" alt=""><span>Самопроверка и доп. гайды</span></a>
+    </nav>
+
+    <div class="sidebar-help">
+      <p>Нужна помощь?</p>
+      <a class="contact sidebar-contact" href="https://t.me/lera_koshh" aria-label="Лера Кошечкина — менеджер проекта в Telegram">
+        <img class="avatar" src="assets/getting-started/avatar.png" alt="" width="40" height="40">
+        <span class="contact-copy"><strong>Лера Кошечкина</strong><small>Менеджер проекта</small></span>
+      </a>
+    </div>
+  </aside>
+
+  <div class="page">
+    <a class="skip" href="#main">К содержанию</a>
+    <header class="topbar">
+      <div class="breadcrumbs">
+        <span class="breadcrumb-parent">Онбординг</span>
+        <span class="breadcrumb-divider" aria-hidden="true">/</span>
+        <strong>Самопроверка и доп. гайды</strong>
+      </div>
+      <div class="page-progress">
+        <span>9 из 9</span>
+        <span class="progress-track" style="--step: 9" aria-hidden="true"></span>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <div class="page-content guide-content guide-content--handoff">
+        <header class="guide-intro"><h1>Самопроверка перед передачей</h1></header>
+        <section class="review-card">
+          <div class="guide-section-intro">
+            <h2>Перед отправкой макета</h2>
+            <p>Пройди чек-лист сверху вниз. Так ты заметишь ошибку в периоде акции или QR-коде до отправки и сэкономишь время на правках</p>
+            <div class="review-controls"><span id="check-progress" aria-live="polite">Отмечено 0 из 6</span><button type="button" id="reset-checks" hidden>Сбросить</button></div>
+          </div>
+          <ul class="review-list" role="list">
+            <li><label><input type="checkbox" data-check="136"><span>Проверь, что в макете указаны правильные продукт, сеть, акция, период и оффер</span></label></li>
+            <li><label><input type="checkbox" data-check="137"><span>Убедись, что подготовлены все заказанные форматы и размеры, а нужные элементы не обрезаны и не потеряны при адаптации</span></label></li>
+            <li><label><input type="checkbox" data-check="138"><span>Проверь, что лигал, QR-код и ссылки соответствуют именно этому формату</span></label></li>
+            <li><label><input type="checkbox" data-check="139"><span>Проверь, что текст, обращение, брендовые элементы, цвета и шрифты соответствуют гайду продукта</span></label></li>
+            <li><label><input type="checkbox" data-check="140"><span>Убедись, что макет и слои названы понятно, версия и статус очевидны, а изображения встроены</span></label></li>
+            <li><label><input type="checkbox" data-check="141"><span>Для печати проверь CMYK, вылеты, размер артборда, разрешение, шрифты, линии реза/сгиба и настройки экспорта</span></label></li>
+          </ul>
+        </section>
+        <section class="guide-section" id="resources">
+          <div class="resources-intro">
+            <div class="guide-section-intro"><h2>Гайды, брендбуки и шаблоны других брендов</h2><p>Пользуйся ссылками по теме задачи. Актуальные гайды и шаблоны проверяй в справочной Figma; если материалы расходятся, ориентируйся на актуальную версию в Figma</p></div>
+            <a class="guide-link" href="https://www.figma.com/design/IRR20EyVxZkhcij2GrZAG1/?node-id=118-220" target="_blank" rel="noopener noreferrer">Справочная Figma<img src="assets/products/outbound.svg" width="16" height="16" alt=""></a>
+          </div>
+          <div class="resource-table-wrap">
+            <table class="resource-table" aria-label="Гайды, брендбуки и шаблоны других брендов">
+              <tbody>
+                <tr><th scope="row">Пятёрочка</th><td><a class="text-link" href="https://www.x5.ru/wp-content/uploads/2022/09/pyaterochka_brandbook.pdf" target="_blank" rel="noopener noreferrer">Брендбук</a></td><td>Перед использованием проверь, не появился ли более новый вариант</td><td><a class="guide-link" href="https://media.x5.ru/Redirect.do?urlId=tmppDWxXF3uOIpfhKLKviBY5LxoQGK4YNMwIEjG4kB0%3D" target="_blank" rel="noopener noreferrer">Шрифт 5kaSans<img src="assets/products/outbound.svg" width="16" height="16" alt=""></a></td></tr>
+                <tr><th scope="row">Пятёрочка</th><td><a class="text-link" href="https://www.figma.com/design/IRR20EyVxZkhcij2GrZAG1/?node-id=184-215" target="_blank" rel="noopener noreferrer">Гайд сторис для МП Пятёрочки</a></td><td>Примеры и гайды разных форматов</td><td></td></tr>
+                <tr><th scope="row">Пятёрочка / Перекрёсток</th><td><a class="text-link" href="https://disk.yandex.ru/d/xWsyMr8W-sBX-Q" target="_blank" rel="noopener noreferrer">Конструктор баннеров для приложений</a></td><td>Проверь формат и размещение под нужную сеть</td><td></td></tr>
+                <tr><th scope="row">Перекрёсток</th><td><a class="text-link" href="https://www.figma.com/design/DvTLGgqY5RCBIMiGFDy4XF/Untitled?node-id=0-1&amp;t=OlArPxX24n4ni7sU-1" target="_blank" rel="noopener noreferrer">Брендбук</a></td><td>Концепция визуальной системы Перекрёстка 2.0</td><td><a class="guide-link" href="https://fonts-online.ru/fonts/gilroy" target="_blank" rel="noopener noreferrer">Шрифт Gilroy<img src="assets/products/outbound.svg" width="16" height="16" alt=""></a></td></tr>
+                <tr><th scope="row">Чижик</th><td><a class="text-link" href="https://mediahub.x5.ru/back/api/brandbook_media/file/Chizhik_brandbook.pdf?prefix=brandbook_" target="_blank" rel="noopener noreferrer">Брендбук</a></td><td>Руководство по использованию фирменного стиля</td><td><a class="guide-link" href="https://disk.yandex.ru/d/b_V5yqFK61aYvg/%D0%A8%D1%80%D0%B8%D1%84%D1%82%D1%8B" target="_blank" rel="noopener noreferrer">Шрифт Fact<img src="assets/products/outbound.svg" width="16" height="16" alt=""></a></td></tr>
+                <tr><th scope="row">Чижик</th><td><a class="text-link" href="https://disk.yandex.ru/d/b_V5yqFK61aYvg" target="_blank" rel="noopener noreferrer">Дополнительные элементы</a></td><td>Файлы фирменных элементов</td><td></td></tr>
+                <tr><th scope="row">Х5</th><td><a class="text-link" href="https://mediahub.x5.ru/back/api/brandbook_media/file/X5__brandbook.pdf?prefix=brandbook_" target="_blank" rel="noopener noreferrer">Брендбук Ony x Х5</a></td><td>Константы стиля</td><td><a class="guide-link" href="https://disk.yandex.ru/d/mLOLjuuVqO8ShQ" target="_blank" rel="noopener noreferrer">Шрифт X5 Sans<img src="assets/products/outbound.svg" width="16" height="16" alt=""></a></td></tr>
+                <tr><th scope="row">X5</th><td><a class="text-link" href="https://disk.360.yandex.ru/d/Yqb41Ca1Qi9VIw" target="_blank" rel="noopener noreferrer">Шаблон презентации Х5</a></td><td>Базовый шаблон презентации</td><td></td></tr>
+                <tr><th scope="row">Х5</th><td><a class="text-link" href="https://www.x5.ru/ru/press-center/corporate-identity/" target="_blank" rel="noopener noreferrer">Брендбуки торговых сетей</a></td><td>Официальная страница Х5 с материалами сетей</td><td></td></tr>
+                <tr><th scope="row">Х5</th><td><a class="text-link" href="https://disk.yandex.ru/d/cbtBeY8T30W3aQ/%23brand" target="_blank" rel="noopener noreferrer">Дополнительные материалы</a></td><td>Дополнительные материалы бренда и бизнесов</td><td></td></tr>
+                <tr><th scope="row">Красный Яр и Слата</th><td><a class="text-link" href="https://disk.yandex.ru/d/cbtBeY8T30W3aQ/%23brand/%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D1%8B%D0%B8%CC%86%20%D0%AF%D1%80%20%D0%B8%20%D0%A1%D0%BB%D0%B0%D1%82%D0%B0" target="_blank" rel="noopener noreferrer">Логотипы</a></td><td>Исключительно логотипы</td><td></td></tr>
+                <tr><th scope="row">Селект</th><td><a class="text-link" href="https://www.figma.com/design/RWf5MTeWFVdHxuDXLIs140/Select_Communication_Guide_Client?node-id=1-31682&amp;t=qxKbou6aRimW9unR-1" target="_blank" rel="noopener noreferrer">Гайд по Селекту</a></td><td>Используй для задач по этому партнёру</td><td><a class="guide-link" href="https://confluence.intranet.rdclr.ru/spaces/XRG/pages/21991167/Select" target="_blank" rel="noopener noreferrer">Шрифты Select<img src="assets/products/outbound.svg" width="16" height="16" alt=""></a></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+        <footer class="page-footer guide-footer">
+          <a class="next-page previous-page" href="print.html"><img src="assets/getting-started/arrow.svg" width="16" height="16" alt="">Картопад и печать</a>
+        </footer>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
