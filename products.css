@@ -149,9 +149,3 @@
 
 .products-footer .next-page { min-height: 36px; }
 .previous-page img { transform: scaleX(-1); }
-.product-copy h2 a:hover {
-  text-decoration: underline;
-  text-underline-offset: 4px;
-}
-
-.product-copy h2 a:focus-visible { outline-color: white; }
